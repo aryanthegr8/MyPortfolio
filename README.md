@@ -1,8 +1,47 @@
-# React + Vite
+# Personal Portfolio Website 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and fully responsive personal portfolio website built to showcase my projects, skills, experience, and development work. The portfolio features a clean UI, smooth animations, and interactive sections to provide an engaging user experience across all devices.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌐 Live Website
+
+🔗 Your Portfolio Link Here
+
+---
+
+## ✨ Features
+
+- 👨‍💻 Modern Portfolio Design
+- 📱 Fully Responsive Layout
+- ⚡ Smooth Animations & Transitions
+- 🧩 Project Showcase Section
+- 🛠️ Skills & Technologies Section
+- 📄 About Me Section
+- 📬 Contact Form
+- 🌙 Professional UI/UX Design
+- 🚀 Optimized Performance
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## 📂 Project Structure
+
+```bash
+Portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+└── README.md
